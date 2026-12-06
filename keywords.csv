@@ -5,8 +5,8 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Kälteeinbruch',de,Causes,#679e2c,#61b00c,2,0.1104268802562281
 'Eis Unfälle',de,Impacts,#a89216,#87830f,1,0.0939994138766928
 'Schnee Eis',de,Hazard,#4287f5,#638ed4,3,0.0760580247017994
+'Schnee Winterdienst',de,Mitigation,#9e3215,#9e3215,2,0.07506766240287574
 'Eis Frost',de,Hazard,#4287f5,#022f78,2,0.0703712504185038
-'Schnee Winterdienst',de,Mitigation,#9e3215,#9e3215,2,0.066123067532795
 'Schnee Klimawandel',de,Causes,#679e2c,#477515,2,0.0614229398029378
 'Schnee Verkehr',de,Impacts,#a89216,#87830f,1,0.0578521126999895
 'Schneefall',de,Hazard,#4287f5,#638ed4,3,0.0516556355701134
