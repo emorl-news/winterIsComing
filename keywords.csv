@@ -9,6 +9,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Eis Frost',de,Hazard,#4287f5,#022f78,2,0.0703712504185038
 'Schnee Winterdienst',de,Mitigation,#9e3215,#9e3215,2,0.0644080680424443
 'Schnee Verkehr',de,Impacts,#a89216,#87830f,1,0.0578521126999895
+'Schnee Sperrung',de,Mitigation,#9e3215,#802d16,1,0.05378850320879083
 'Schneefall',de,Hazard,#4287f5,#638ed4,3,0.0516556355701134
 'Glätte',de,Hazard,#4287f5,#4b4a63,1,0.051340840857068
 'Schnee Ski',de,Impacts,#a89216,#bfba22,2,0.0511420788941483
@@ -19,7 +20,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Schnee Schulausfälle',de,Mitigation,#9e3215,#802d16,1,0.0112755374967394
 'Schnee Rodeln',de,Impacts,#a89216,#bfba22,1,0.0053077397373303
 'Schnee streuen',de,Mitigation,#9e3215,#9e3215,1,0.0048213868014507
-'Schnee Sperrung',de,Mitigation,#9e3215,#802d16,1,0.0039275978926951
 'Glatteis Feuerwehr',de,Mitigation,#9e3215,#d64118,1,0.0036611889877451
 'Glatteis Stau',de,Impacts,#a89216,#a89216,1,0.0029223161978409
 'Frost Verspätung',de,Impacts,#a89216,#a89216,1,0.0005177542209451
