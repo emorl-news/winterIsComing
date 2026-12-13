@@ -1,7 +1,8 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
-'Schnee Wetterdienst',de,Mitigation,#9e3215,#802d16,3,0.21344857283049457
+'Schnee Wetterdienst',de,Mitigation,#9e3215,#802d16,3,0.2134485728304945
 'Glatteis',de,Hazard,#4287f5,#3b4a73,2,0.1785327165764911
 'Frost',de,Hazard,#4287f5,#315fa8,3,0.1344482945759458
+'Glatteis Feuerwehr',de,Mitigation,#9e3215,#d64118,2,0.11621207063958333
 'Kälteeinbruch',de,Causes,#679e2c,#61b00c,2,0.1104268802562281
 'Schnee Klimawandel',de,Causes,#679e2c,#477515,2,0.1099599188324971
 'Eis Unfälle',de,Impacts,#a89216,#87830f,1,0.0807995917951888
@@ -20,7 +21,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Schnee Schulausfälle',de,Mitigation,#9e3215,#802d16,1,0.0112755374967394
 'Schnee Rodeln',de,Impacts,#a89216,#bfba22,1,0.0053077397373303
 'Schnee streuen',de,Mitigation,#9e3215,#9e3215,1,0.0048213868014507
-'Glatteis Feuerwehr',de,Mitigation,#9e3215,#d64118,1,0.0036611889877451
 'Glatteis Stau',de,Impacts,#a89216,#a89216,1,0.0029223161978409
 'Frost Verspätung',de,Impacts,#a89216,#a89216,1,0.0005177542209451
 'Schnee Luftmassengrenze',de,Causes,#679e2c,#7db344,1,0.0004340580871697
