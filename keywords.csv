@@ -1,7 +1,7 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Schnee Wetterdienst',de,Mitigation,#9e3215,#802d16,3,0.2134485728304945
 'Glatteis',de,Hazard,#4287f5,#3b4a73,3,0.2112544590900174
-'Schnee Klimawandel',de,Causes,#679e2c,#477515,2,0.13919582635245012
+'Schnee Klimawandel',de,Causes,#679e2c,#477515,2,0.1391958263524501
 'Frost',de,Hazard,#4287f5,#315fa8,3,0.1344482945759458
 'Frost Verspätung',de,Impacts,#a89216,#a89216,1,0.1282566606746328
 'Glatteis Feuerwehr',de,Mitigation,#9e3215,#d64118,2,0.1162120706395833
@@ -26,4 +26,4 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Schnee Luftmassengrenze',de,Causes,#679e2c,#7db344,1,0.0004340580871697
 'Schnee Räumfahrzeug',de,Mitigation,#9e3215,#b55035,1,0.0003346889193031
 'Schnee Umleitung',de,Mitigation,#9e3215,#802d16,1,2.279501827278445e-05
-'Schnee Tiefdruck',de,Causes,#679e2c,#679e2c,1,1.7857735271575613e-07
+'Schnee Tiefdruck',de,Causes,#679e2c,#679e2c,1,1.517907498083927e-07
