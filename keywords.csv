@@ -4,8 +4,8 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Schnee Klimawandel',de,Causes,#679e2c,#477515,2,0.1391958263524501
 'Frost',de,Hazard,#4287f5,#315fa8,3,0.1344482945759458
 'Frost Verspätung',de,Impacts,#a89216,#a89216,1,0.1282566606746328
-'Glatteis Feuerwehr',de,Mitigation,#9e3215,#d64118,2,0.1162120706395833
-'Schneefall',de,Hazard,#4287f5,#638ed4,3,0.10496087523459638
+'Schneefall',de,Hazard,#4287f5,#638ed4,3,0.1049608752345963
+'Glatteis Feuerwehr',de,Mitigation,#9e3215,#d64118,2,0.0995303350436458
 'Kälteeinbruch',de,Causes,#679e2c,#61b00c,1,0.0938631782177938
 'Eis Unfälle',de,Impacts,#a89216,#87830f,1,0.0807995917951888
 'Schnee Eis',de,Hazard,#4287f5,#638ed4,3,0.0760580247017994
