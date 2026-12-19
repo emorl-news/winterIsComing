@@ -4,7 +4,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Schnee Klimawandel',de,Causes,#679e2c,#477515,2,0.1485291663650998
 'Frost',de,Hazard,#4287f5,#315fa8,3,0.1344482945759458
 'Frost Verspätung',de,Impacts,#a89216,#a89216,1,0.1282566606746328
-'Kälteeinbruch',de,Causes,#679e2c,#61b00c,2,0.10932101800686386
+'Kälteeinbruch',de,Causes,#679e2c,#61b00c,2,0.1093210180068638
 'Schneefall',de,Hazard,#4287f5,#638ed4,3,0.1049608752345963
 'Glatteis Feuerwehr',de,Mitigation,#9e3215,#d64118,2,0.0995303350436458
 'Eis Unfälle',de,Impacts,#a89216,#87830f,1,0.0809298780259104
@@ -14,8 +14,8 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Schnee Verkehr',de,Impacts,#a89216,#87830f,1,0.0578521126999895
 'Glätte',de,Hazard,#4287f5,#4b4a63,1,0.051340840857068
 'Schnee Ski',de,Impacts,#a89216,#bfba22,2,0.0511420788941483
-'Schnee Sperrung',de,Mitigation,#9e3215,#802d16,1,0.0461702727274721
 'Schnee Langlauf',de,Impacts,#a89216,#bfba22,1,0.0434332819972467
+'Schnee Sperrung',de,Mitigation,#9e3215,#802d16,1,0.03984479181835129
 'Schnee Wetterlage',de,Causes,#679e2c,#7db344,1,0.0386020293260061
 'glatte Straßen',de,Impacts,#a89216,#87830f,1,0.015211097336293
 'Frost Flughafen',de,Impacts,#a89216,#bfba22,1,0.0149477048910881
