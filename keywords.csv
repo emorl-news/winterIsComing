@@ -23,7 +23,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Schnee Schulausfälle',de,Mitigation,#9e3215,#802d16,1,0.0112755374967394
 'Schnee streuen',de,Mitigation,#9e3215,#9e3215,1,0.0048213868014507
 'Glatteis Stau',de,Impacts,#a89216,#a89216,1,0.0024839687681647
+'Schnee Räumfahrzeug',de,Mitigation,#9e3215,#b55035,1,0.000584515581407635
 'Schnee Luftmassengrenze',de,Causes,#679e2c,#7db344,1,0.0004340580871697
-'Schnee Räumfahrzeug',de,Mitigation,#9e3215,#b55035,1,0.0003346889193031
 'Schnee Umleitung',de,Mitigation,#9e3215,#802d16,1,2.279501827278445e-05
 'Schnee Tiefdruck',de,Causes,#679e2c,#679e2c,1,1.290221373371338e-07
