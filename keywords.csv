@@ -5,7 +5,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Frost',de,Hazard,#4287f5,#315fa8,3,0.178328199480463
 'Schnee Klimawandel',de,Causes,#679e2c,#477515,2,0.1625934285531919
 'Kälteeinbruch',de,Causes,#679e2c,#61b00c,2,0.1093210180068638
-'Schnee Luftmassengrenze',de,Causes,#679e2c,#7db344,2,0.10902747951028308
+'Schnee Luftmassengrenze',de,Causes,#679e2c,#7db344,2,0.109027479510283
 'Schneefall',de,Hazard,#4287f5,#638ed4,3,0.1049608752345963
 'Frost Flughafen',de,Impacts,#a89216,#bfba22,2,0.1034556241574248
 'Glatteis Feuerwehr',de,Mitigation,#9e3215,#d64118,2,0.0995303350436458
@@ -23,7 +23,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'glatte Straßen',de,Impacts,#a89216,#87830f,1,0.015211097336293
 'Schnee Schulausfälle',de,Mitigation,#9e3215,#802d16,1,0.0112755374967394
 'Schnee streuen',de,Mitigation,#9e3215,#9e3215,1,0.0048213868014507
-'Glatteis Stau',de,Impacts,#a89216,#a89216,1,0.0024839687681647
+'Glatteis Stau',de,Impacts,#a89216,#a89216,1,0.0021113734529399947
 'Schnee Räumfahrzeug',de,Mitigation,#9e3215,#b55035,1,0.0005845155814076
 'Schnee Umleitung',de,Mitigation,#9e3215,#802d16,1,2.279501827278445e-05
 'Schnee Tiefdruck',de,Causes,#679e2c,#679e2c,1,1.290221373371338e-07
