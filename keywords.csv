@@ -9,9 +9,9 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Schneefall',de,Hazard,#4287f5,#638ed4,3,0.1049608752345963
 'Frost Flughafen',de,Impacts,#a89216,#bfba22,2,0.1034556241574248
 'Glatteis Feuerwehr',de,Mitigation,#9e3215,#d64118,2,0.0995303350436458
-'Eis Unfälle',de,Impacts,#a89216,#87830f,1,0.0809298780259104
 'Schnee Eis',de,Hazard,#4287f5,#638ed4,3,0.0760580247017994
 'Eis Frost',de,Hazard,#4287f5,#022f78,2,0.0703712504185038
+'Eis Unfälle',de,Impacts,#a89216,#87830f,1,0.07029054632202383
 'Schnee Winterdienst',de,Mitigation,#9e3215,#9e3215,2,0.0644080680424443
 'Schnee Verkehr',de,Impacts,#a89216,#87830f,1,0.0578521126999895
 'Glätte',de,Hazard,#4287f5,#4b4a63,1,0.051340840857068
@@ -23,7 +23,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'glatte Straßen',de,Impacts,#a89216,#87830f,1,0.015211097336293
 'Schnee Schulausfälle',de,Mitigation,#9e3215,#802d16,1,0.0112755374967394
 'Schnee streuen',de,Mitigation,#9e3215,#9e3215,1,0.0048213868014507
-'Glatteis Stau',de,Impacts,#a89216,#a89216,1,0.0021113734529399947
+'Glatteis Stau',de,Impacts,#a89216,#a89216,1,0.0021113734529399
 'Schnee Räumfahrzeug',de,Mitigation,#9e3215,#b55035,1,0.0005845155814076
 'Schnee Umleitung',de,Mitigation,#9e3215,#802d16,1,2.279501827278445e-05
 'Schnee Tiefdruck',de,Causes,#679e2c,#679e2c,1,1.290221373371338e-07
