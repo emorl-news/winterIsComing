@@ -21,7 +21,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Schnee Sperrung',de,Mitigation,#9e3215,#802d16,1,0.0344681330455985
 'Schnee Rodeln',de,Impacts,#a89216,#bfba22,1,0.0244616987767307
 'glatte Straßen',de,Impacts,#a89216,#87830f,1,0.015211097336293
-'Schnee Schulausfälle',de,Mitigation,#9e3215,#802d16,1,0.0112755374967394
+'Schnee Schulausfälle',de,Mitigation,#9e3215,#802d16,1,0.00958420687222849
 'Schnee streuen',de,Mitigation,#9e3215,#9e3215,1,0.0048213868014507
 'Glatteis Stau',de,Impacts,#a89216,#a89216,1,0.0021113734529399
 'Schnee Räumfahrzeug',de,Mitigation,#9e3215,#b55035,1,0.0005845155814076
