@@ -1,6 +1,6 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Frost Verspätung',de,Impacts,#a89216,#a89216,2,0.3870474031244124
-'Glatteis',de,Hazard,#4287f5,#3b4a73,3,0.2257078402341114
+'Glatteis',de,Hazard,#4287f5,#3b4a73,3,0.21748184062756612
 'Schnee Wetterdienst',de,Mitigation,#9e3215,#802d16,3,0.2134485728304945
 'Frost',de,Hazard,#4287f5,#315fa8,3,0.178328199480463
 'Schnee Klimawandel',de,Causes,#679e2c,#477515,2,0.1625934285531919
@@ -21,7 +21,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Schnee Sperrung',de,Mitigation,#9e3215,#802d16,1,0.0344681330455985
 'Schnee Rodeln',de,Impacts,#a89216,#bfba22,1,0.0244616987767307
 'glatte Straßen',de,Impacts,#a89216,#87830f,1,0.015211097336293
-'Schnee Schulausfälle',de,Mitigation,#9e3215,#802d16,1,0.00958420687222849
+'Schnee Schulausfälle',de,Mitigation,#9e3215,#802d16,1,0.0095842068722284
 'Schnee streuen',de,Mitigation,#9e3215,#9e3215,1,0.0048213868014507
 'Glatteis Stau',de,Impacts,#a89216,#a89216,1,0.0021113734529399
 'Schnee Räumfahrzeug',de,Mitigation,#9e3215,#b55035,1,0.0005845155814076
