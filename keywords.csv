@@ -17,8 +17,8 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Glätte',de,Hazard,#4287f5,#4b4a63,1,0.051340840857068
 'Schnee Ski',de,Impacts,#a89216,#bfba22,2,0.0511420788941483
 'Schnee Langlauf',de,Impacts,#a89216,#bfba22,1,0.0434332819972467
-'Schnee Sperrung',de,Mitigation,#9e3215,#802d16,1,0.0398447918183512
 'Schnee Wetterlage',de,Causes,#679e2c,#7db344,1,0.0386020293260061
+'Schnee Sperrung',de,Mitigation,#9e3215,#802d16,1,0.034468133045598516
 'Schnee Rodeln',de,Impacts,#a89216,#bfba22,1,0.0244616987767307
 'glatte Straßen',de,Impacts,#a89216,#87830f,1,0.015211097336293
 'Schnee Schulausfälle',de,Mitigation,#9e3215,#802d16,1,0.0112755374967394
