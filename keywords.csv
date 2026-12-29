@@ -6,9 +6,9 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Schnee Klimawandel',de,Causes,#679e2c,#477515,2,0.1410551942702131
 'Kälteeinbruch',de,Causes,#679e2c,#61b00c,2,0.1246446238772628
 'Schneefall',de,Hazard,#4287f5,#638ed4,3,0.1049608752345963
-'Glatteis Feuerwehr',de,Mitigation,#9e3215,#d64118,2,0.0995303350436458
 'Schnee Luftmassengrenze',de,Causes,#679e2c,#7db344,2,0.0928233725837405
 'Frost Flughafen',de,Impacts,#a89216,#bfba22,1,0.087937355533811
+'Glatteis Feuerwehr',de,Mitigation,#9e3215,#d64118,2,0.08535085978709894
 'Schnee Eis',de,Hazard,#4287f5,#638ed4,3,0.0760580247017994
 'Eis Frost',de,Hazard,#4287f5,#022f78,2,0.0703712504185038
 'Eis Unfälle',de,Impacts,#a89216,#87830f,1,0.0702905463220238
