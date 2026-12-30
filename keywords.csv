@@ -4,7 +4,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Glatteis',de,Hazard,#4287f5,#3b4a73,3,0.1943610495334311
 'Frost',de,Hazard,#4287f5,#315fa8,3,0.1580101158746344
 'Schnee Klimawandel',de,Causes,#679e2c,#477515,2,0.1410551942702131
-'Kälteeinbruch',de,Causes,#679e2c,#61b00c,2,0.1246446238772628
+'Kälteeinbruch',de,Causes,#679e2c,#61b00c,1,0.10594818529567339
 'Schneefall',de,Hazard,#4287f5,#638ed4,3,0.1049608752345963
 'Frost Flughafen',de,Impacts,#a89216,#bfba22,1,0.087937355533811
 'Glatteis Feuerwehr',de,Mitigation,#9e3215,#d64118,2,0.0853508597870989
