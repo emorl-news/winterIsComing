@@ -1,5 +1,5 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
-'Frost Verspätung',de,Impacts,#a89216,#a89216,2,0.4294403376557505
+'Frost Verspätung',de,Impacts,#a89216,#a89216,2,0.4654743320073879
 'Schnee Wetterdienst',de,Mitigation,#9e3215,#802d16,3,0.209110629633193
 'Glatteis',de,Hazard,#4287f5,#3b4a73,3,0.1943610495334311
 'Frost',de,Hazard,#4287f5,#315fa8,3,0.1580101158746344
@@ -11,7 +11,7 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Schnee Eis',de,Hazard,#4287f5,#638ed4,3,0.0760580247017994
 'Eis Frost',de,Hazard,#4287f5,#022f78,2,0.0703712504185038
 'Eis Unfälle',de,Impacts,#a89216,#87830f,1,0.0702905463220238
-'Schnee Luftmassengrenze',de,Causes,#679e2c,#7db344,1,0.06721491444175248
+'Schnee Luftmassengrenze',de,Causes,#679e2c,#7db344,1,0.0672149144417524
 'Schnee Winterdienst',de,Mitigation,#9e3215,#9e3215,2,0.0644080680424443
 'Schnee Verkehr',de,Impacts,#a89216,#87830f,1,0.0578521126999895
 'Glätte',de,Hazard,#4287f5,#4b4a63,1,0.051340840857068
