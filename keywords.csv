@@ -1,12 +1,12 @@
 keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Frost Verspätung',de,Impacts,#a89216,#a89216,2,0.4654743320073879
 'Schnee Wetterdienst',de,Mitigation,#9e3215,#802d16,3,0.209110629633193
-'Glatteis',de,Hazard,#4287f5,#3b4a73,3,0.18470840710341643
+'Glatteis',de,Hazard,#4287f5,#3b4a73,3,0.1847084071034164
 'Frost',de,Hazard,#4287f5,#315fa8,3,0.1580101158746344
 'Schnee Klimawandel',de,Causes,#679e2c,#477515,2,0.1410551942702131
+'Frost Flughafen',de,Impacts,#a89216,#bfba22,1,0.13549682720373935
 'Kälteeinbruch',de,Causes,#679e2c,#61b00c,1,0.1059481852956733
 'Schneefall',de,Hazard,#4287f5,#638ed4,3,0.1049608752345963
-'Frost Flughafen',de,Impacts,#a89216,#bfba22,1,0.087937355533811
 'Glatteis Feuerwehr',de,Mitigation,#9e3215,#d64118,2,0.0853508597870989
 'Schnee Eis',de,Hazard,#4287f5,#638ed4,3,0.0760580247017994
 'Eis Frost',de,Hazard,#4287f5,#022f78,2,0.0703712504185038
